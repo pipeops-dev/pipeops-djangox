@@ -11,7 +11,7 @@ django-crispy-forms==2.3
 django-debug-toolbar==4.4.6
 gunicorn==22.0.0
 idna==3.18
-oauthlib==4.0.0
+oauthlib==4.0.1
 packaging==24.2
 psycopg==3.2.3
 psycopg-binary==3.2.3
